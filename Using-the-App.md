@@ -86,6 +86,32 @@ Rate a book or a seller from one to five stars, with an optional title and
 review, once you have bought from them. You can edit your review later, report
 one that breaks the rules, and read the seller's reply.
 
+## Notifications
+
+The bell at the top of Home shows how many notifications are unread. Tap it
+for the full list; tap one to open what it is about, or use **Mark all as
+read**. The gear opens the choices: for each kind of notification (orders,
+returns, reviews, deals and so on) you can turn it off in the app, and, where
+the shop sends them, by e-mail.
+
+With notifications allowed, the phone shows them even when the app is closed.
+The app asks for this on the notification list, the Account page and after an
+order, never at launch. In Android's settings for the app you can tune each
+channel: orders and returns, messages, deals, account, and news.
+
+Each push carries only a reference number; the app fetches the details from
+the shop over a secure connection, so nothing personal passes through Google.
+Signing out stops notifications on that phone.
+
+## Messages
+
+Tap the message icon on Home, or **Account → Messages**, for your
+conversations with buyers and sellers. To ask about a book, tap **Message the
+seller** on the book's page or on the seller's shop. You can send text and
+photos; new messages arrive at once while the app is open, and as
+notifications when it is not. **Delete conversation** (in the ⋮ menu) removes
+it for both of you.
+
 ## The Wanted board
 
 Looking for a book nobody has listed? Open **Account → Wanted board** and tap
@@ -117,7 +143,8 @@ the Wanted board and **Invite friends**.
 
 When your phone is offline, a strip at the bottom says so, and screens you have
 opened before show their saved copy. Placing, cancelling or returning an
-order, changing your cart and writing reviews need a connection.
+order, changing your cart, writing reviews and sending messages need a
+connection.
 
 ## Accessibility
 

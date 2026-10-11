@@ -17,7 +17,7 @@ it is built.
 | Page | For |
 | --- | --- |
 | [Installing the App](Installing-the-App) | Downloading the APK, installing it, checking it, and updates |
-| [Using the App](Using-the-App) | The tabs, search, the cart, checkout, orders, returns, reviews and your account |
+| [Using the App](Using-the-App) | The tabs, search, the cart, checkout, orders, returns, reviews, notifications, messages and your account |
 | [Troubleshooting and FAQ](Troubleshooting-and-FAQ) | Common questions and quick fixes |
 
 ## Working on the project
