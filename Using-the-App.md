@@ -112,6 +112,27 @@ photos; new messages arrive at once while the app is open, and as
 notifications when it is not. **Delete conversation** (in the ⋮ menu) removes
 it for both of you.
 
+## Selling
+
+Open **Account → Selling**.
+
+- **List a book:** add up to 10 photos (the first is the cover; tap another to
+  make it the cover), the title and author, any other details, whether it is
+  new or second-hand and its condition, one or more categories, and a price.
+  An optional discount can be a percentage or an amount in taka; the form shows
+  what the book sells for and what you receive after the shop's 5% fee. The
+  shop pays sellers by bKash, so the first listing asks for your bKash number.
+- **My books:** tap a listing to change its price, stock or discount, see it as
+  buyers do, or delete it. Each listing shows its views and saves, and how many
+  buyers are waiting for it while it is sold out.
+- **Orders for my books:** each order shows the buyer, their note, what you
+  receive and where the payment stands. Open one to move it on up to
+  **Shipped**, after which the shop's courier takes over, or to cancel your
+  books before it ships. The PDF button saves the order slip.
+
+On the Wanted board, **Have it? List it** opens the listing form with the
+book's details filled in.
+
 ## The Wanted board
 
 Looking for a book nobody has listed? Open **Account → Wanted board** and tap
