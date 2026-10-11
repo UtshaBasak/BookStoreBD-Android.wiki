@@ -15,7 +15,7 @@ Release builds are minified and shrunk with R8.
 The version is set once, in `app/build.gradle.kts`:
 
 ```kotlin
-val appVersionName = "0.1.0"
+val appVersionName = "0.2.0"
 ```
 
 The version code is derived from it (`major * 10000 + minor * 100 + patch`), so

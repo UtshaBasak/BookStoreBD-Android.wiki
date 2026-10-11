@@ -6,9 +6,12 @@ are on returns to its first screen, and Back from another tab returns to Home.
 
 ## Home
 
-Shelves of books, as on the website: **Quick deals**, **Trending now**, books
-you viewed recently, **Shop by category** and **Popular writers**. Tap the
-search box to start searching, or **See all** on a shelf to open it in Browse.
+Shelves of books, as on the website: **Quick deals**, **Latest books**,
+**Trending now**, **Top picks for you**, books you viewed recently, **Shop by
+category** and **Popular writers**, among others. Top picks come from what you
+have bought, saved and looked at; until there is something to go on, they are
+the best-rated books in stock. Tap the search box to start searching, or **See
+all** on a shelf to open it in Browse.
 
 ## Searching and browsing
 
@@ -31,13 +34,18 @@ seller's notes for second-hand books, and who sells it. From here you can:
 - choose a quantity and **Add to cart**;
 - tap the heart to add it to your **Wishlist**;
 - **Share** it;
-- open the seller's shop with **Visit shop**.
+- open the seller's shop with **Visit shop**;
+- when it is sold out, ask to hear when a copy is listed;
+- read reviews, and write your own once you have bought it.
 
 ## Wishlist and cart
 
 Both are kept with your account, so you need to be signed in, and both are the
 same as on the website: a book added on the phone is in your cart on the
 computer too. The **Cart** tab shows a badge with the number of books in it.
+
+The wishlist can be sorted: recently saved, saved first, in stock first,
+biggest discount, price either way, or by title. The app remembers your choice.
 
 In the cart, change quantities with **−** and **+**, or remove a book. The books
 total is shown at the bottom, and the delivery charge is added at checkout.
@@ -57,8 +65,44 @@ which you can copy, and the amount to have ready. If a book sold out while you
 were checking out, the confirmation says so and the rest of the order goes
 ahead.
 
+## Your orders
+
+Open **Account → My orders**.
+
+- **Orders** lists each order with its status and total. Search by order
+  number, title or author, filter by status, and sort by date or total.
+- **Books bought** lists every book you have ordered, with shortcuts to return
+  it or review it.
+- Tap an order to **track** it step by step. While it can still be cancelled,
+  **Cancel this order** is offered; you can say why if you like.
+- Once a book is delivered, **Return a book** stays available for the return
+  window. Describe the problem, add photos, and give a bKash number for the
+  refund.
+- The **PDF** button on an order saves its receipt to your phone.
+
+## Reviews
+
+Rate a book or a seller from one to five stars, with an optional title and
+review, once you have bought from them. You can edit your review later, report
+one that breaks the rules, and read the seller's reply.
+
+## The Wanted board
+
+Looking for a book nobody has listed? Open **Account → Wanted board** and tap
+**Ask for a book**. Sellers see the board, and others can add their voice to
+your request. A search that finds nothing also offers to ask.
+
 ## Account
 
+The Account tab shows your profile photo and banner, a checklist of details
+that make checkout and returns smoother, and shortcuts to your orders, wishlist,
+the Wanted board and **Invite friends**.
+
+- **Edit** your photo, banners, phone, address, birthday or password. Changing
+  the password or your bKash number asks for your current password first.
+- **Two-step sign-in** sends a code to your email each time you sign in.
+- **Privacy and data:** choose whether the app remembers your searches and the
+  books you open, download a copy of your data, or delete your account.
 - **Sign in**, **create an account**, or **reset your password**. Continue with
   Google appears when the shop has it turned on.
 - **Appearance:** same as the phone, light, or dark.
@@ -72,8 +116,8 @@ ahead.
 ## Offline
 
 When your phone is offline, a strip at the bottom says so, and screens you have
-opened before show their saved copy. Placing an order and changing your cart
-need a connection.
+opened before show their saved copy. Placing, cancelling or returning an
+order, changing your cart and writing reviews need a connection.
 
 ## Accessibility
 

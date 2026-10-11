@@ -17,7 +17,7 @@ it is built.
 | Page | For |
 | --- | --- |
 | [Installing the App](Installing-the-App) | Downloading the APK, installing it, checking it, and updates |
-| [Using the App](Using-the-App) | The tabs, search, the cart, checkout, and your account |
+| [Using the App](Using-the-App) | The tabs, search, the cart, checkout, orders, returns, reviews and your account |
 | [Troubleshooting and FAQ](Troubleshooting-and-FAQ) | Common questions and quick fixes |
 
 ## Working on the project
@@ -46,3 +46,8 @@ it is built.
 Guides for selling, orders, returns and payouts, which work the same way for
 app and website customers, are in the
 [website's wiki](https://github.com/UtshaBasak/BookStoreBD/wiki).
+
+## Roadmap
+
+The [roadmap](https://github.com/UtshaBasak/BookStoreBD-Android/blob/main/docs/ROADMAP.md)
+lists every website feature and where it stands in the app.
