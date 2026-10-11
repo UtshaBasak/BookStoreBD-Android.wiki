@@ -27,7 +27,8 @@ flowchart TD
 | --- | --- |
 | `app` | `MainActivity`, the five-tab Navigation 3 shell, Hilt setup, flavours and the updater |
 | `feature:*` | One screen or flow each, with its ViewModel and strings |
-| `core:ui` | Shared composables (book cards, prices, loading and error states) and the routes |
+| `core:ui` | Shared composables (book cards, prices, loading and error states), the routes and the website's links |
+| `core:scanner` | The ISBN barcode scanner: CameraX for the picture, ZXing to read it, all on the phone |
 | `core:designsystem` | The theme: the website's colours, Plus Jakarta Sans, light and dark |
 | `core:data` | Repositories, the session manager and the network monitor |
 | `core:network` | The Retrofit API, DTOs, mappers and OkHttp interceptors |

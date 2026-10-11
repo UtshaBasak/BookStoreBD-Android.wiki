@@ -21,6 +21,12 @@ all** on a shelf to open it in Browse.
   "putul nacher itikotha" finds পুতুলনাচের ইতিকথা.
 - **Voice search:** tap the microphone and say a title or writer, in Bangla or
   English.
+- **Scan a book:** tap the barcode button in the search box and point the
+  camera at the barcode on the back of a book. The app searches for its ISBN.
+  The camera is used only while the scanner is open; the picture is read on
+  your phone and never stored or sent. If you turn the camera down, **Type it
+  instead** closes the scanner, and the scanner explains how to allow the
+  camera later.
 - **Filters:** new or second-hand, condition, categories, price range, rating,
   in stock only, and deals only.
 - **Sort:** most relevant, newest, best rated, price (low to high or high to
@@ -133,6 +139,9 @@ Open **Account → Selling**.
 On the Wanted board, **Have it? List it** opens the listing form with the
 book's details filled in.
 
+When you list a book, the barcode button in the **ISBN** field scans it in
+the same way and fills the field.
+
 ## The Wanted board
 
 Looking for a book nobody has listed? Open **Account → Wanted board** and tap
@@ -159,6 +168,24 @@ the Wanted board and **Invite friends**.
   terms of use.
 - **Sign out everywhere else** ends every other session on your account, on
   other phones and browsers. **Sign out** ends this one.
+
+## Shortcuts and links
+
+- **Home-screen shortcuts:** touch and hold the app's icon for **Search for
+  books**, **Scan a book**, **Your cart** and **Your orders**. Drag one to the
+  home screen to keep it there.
+- **Links:** links to BookStoreBD's books, shops, searches, orders, cart,
+  wishlist, messages and notifications open in the app when it is installed,
+  from a message, an e-mail or the browser. The policies and the shop's
+  administration open on the website.
+
+## Tablets and foldables
+
+On a tablet, an unfolded foldable or a phone held sideways, the tabs run down
+the side of the screen. Messages, your orders and the orders for your books
+open beside their lists, a book's pictures sit beside its details, and lists
+and forms keep a comfortable reading width. Turning or folding the device keeps
+your place.
 
 ## Offline
 
