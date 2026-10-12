@@ -6,12 +6,20 @@ are on returns to its first screen, and Back from another tab returns to Home.
 
 ## Home
 
-Shelves of books, as on the website: **Quick deals**, **Latest books**,
-**Trending now**, **Top picks for you**, books you viewed recently, **Shop by
-category** and **Popular writers**, among others. Top picks come from what you
-have bought, saved and looked at; until there is something to go on, they are
-the best-rated books in stock. Tap the search box to start searching, or **See
-all** on a shelf to open it in Browse.
+Under the search box, quick links open **Categories** (every subject, in
+groups), **New books**, **Second-hand**, **Quick deals**, **In stock now** and
+the **Wanted board**. Below them, **Browse all books** and **Sell a book** sit
+with the shop's promises: cash on delivery, the return window, and the lowest
+delivery charge.
+
+Then come shelves of books, as on the website, each with a line saying what it
+holds: **Quick deals**, **Latest books**, **Trending now**, **Top picks for
+you**, **Shop by category**, **Bestsellers**, **Most popular**, **Popular
+writers**, **Top rated**, **Under ৳300**, **Discover something new** and
+books you viewed recently. Top picks come from what you have bought, saved and
+looked at; until there is something to go on, they are the best-rated books in
+stock. **See all** on a shelf opens it in Browse. Book cards show how often a
+book has been viewed and saved.
 
 ## Searching and browsing
 
@@ -19,8 +27,11 @@ all** on a shelf to open it in Browse.
   writers, categories and sellers, plus your recent searches and what is
   popular. The search matches by sound across Bangla and English, so
   "putul nacher itikotha" finds পুতুলনাচের ইতিকথা.
-- **Voice search:** tap the microphone and say a title or writer, in Bangla or
-  English.
+- **Voice search:** tap the microphone and say a title or writer. Choose
+  English or বাংলা under the search box; the app remembers your choice.
+- **Clear recent searches** removes them all at once.
+- **Results** say how many books match, and show the sellers whose name
+  matches, with a link to their shop.
 - **Scan a book:** tap the barcode button in the search box and point the
   camera at the barcode on the back of a book. The app searches for its ISBN.
   The camera is used only while the scanner is open; the picture is read on
@@ -63,7 +74,9 @@ In the cart, change quantities with **−** and **+**, save a book to the
 wishlist, or remove it. A book that sells out stays in your cart, left out of
 the total, with **Notify me when it is back**; you can still check out the
 rest. The books total is shown at the bottom, and the delivery charge is added
-at checkout.
+at checkout. Under your books, **Continue shopping** takes you back to Browse,
+and the shop's promises say how payment, returns and delivery work. A book's
+page lists them too.
 
 ## Checkout
 
@@ -88,11 +101,15 @@ says so and the rest of the order goes ahead.
 
 Open **Account → My orders**.
 
-- **Orders** lists each order with its status and total. Search by order
-  number, title or author, filter by status, and sort by date or total.
+- **Orders** lists each order with its status, its books, delivery, any
+  discount and its total. Copy an order's number, cancel it while it is only
+  confirmed, or return its books once delivered, straight from the list. Search
+  by order number, title or author, filter by status, and sort by date or
+  total.
 - **Books bought** lists every book you have ordered, with shortcuts to return
   it or review it.
-- Tap an order to **track** it step by step. While it can still be cancelled,
+- Tap an order to **track** it step by step; each book shows whether it is new
+  or second-hand, its condition, and its seller. While it can still be cancelled,
   **Cancel this order** is offered; you can say why if you like.
 - Once a book is delivered, **Return a book** stays available for the return
   window. Describe the problem, add photos, and give a bKash number for the
@@ -108,8 +125,8 @@ one that breaks the rules, and read the seller's reply.
 ## Notifications
 
 The bell at the top of Home shows how many notifications are unread. Tap it
-for the full list; tap one to open what it is about, or use **Mark all as
-read**. The gear opens the choices: for each kind of notification (orders,
+for the full list; tap one to open what it is about, use **Mark all as
+read**, or show **Unread only**. The gear opens the choices: for each kind of notification (orders,
 returns, reviews, deals and so on) you can turn it off in the app, and, where
 the shop sends them, by e-mail.
 
@@ -163,9 +180,13 @@ your request. A search that finds nothing also offers to ask.
 
 ## Account
 
-The Account tab shows your profile photo and banner, a checklist of details
-that make checkout and returns smoother, and shortcuts to your orders, wishlist,
-the Wanted board and **Invite friends**.
+The Account tab shows your profile photo and banner, the details you have
+given, a checklist of details that make checkout and returns smoother, and
+shortcuts to your orders, wishlist, the Wanted board and **Invite friends**.
+Switch between **Buyer profile** and **Seller profile**, as on the website: the
+seller side has its own banner and checklist, shows the bKash number your sales
+are paid to (or asks you to add one), and lists your books and the orders for
+them.
 
 - **Edit** your photo, banners, phone, address, birthday or password. Changing
   the password or your bKash number asks for your current password first.
@@ -177,8 +198,9 @@ the Wanted board and **Invite friends**.
 - **Appearance:** same as the phone, light, or dark.
 - **Language:** same as the phone, English, or বাংলা.
 - **Updates:** check for a newer version of the app.
-- Links to **How the shop works**, the returns and privacy policies, and the
-  terms of use.
+- Links to **How the shop works**, the returns and privacy policies, the terms
+  of use, **About us** and the **Contact page**, and the shop's e-mail address,
+  which opens your e-mail app.
 - **Sign out everywhere else** ends every other session on your account, on
   other phones and browsers. **Sign out** ends this one.
 
