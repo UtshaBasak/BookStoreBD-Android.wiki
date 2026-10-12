@@ -50,26 +50,39 @@ Both are kept with your account, so you need to be signed in, and both are the
 same as on the website: a book added on the phone is in your cart on the
 computer too. The **Cart** tab shows a badge with the number of books in it.
 
+**Add to cart** on any book card, in a seller's shop or on your wishlist puts
+the book in your cart; once it is in, the same button says **Remove from cart**.
+On a book's page, the quantity shows how many copies are in your cart and
+changes them there.
+
 The wishlist can be sorted: recently saved, saved first, in stock first,
 biggest discount, price either way, or by title. The app remembers your choice.
+A sold-out book offers **Notify me when it is back** instead of the cart.
 
-In the cart, change quantities with **−** and **+**, or remove a book. The books
-total is shown at the bottom, and the delivery charge is added at checkout.
+In the cart, change quantities with **−** and **+**, save a book to the
+wishlist, or remove it. A book that sells out stays in your cart, left out of
+the total, with **Notify me when it is back**; you can still check out the
+rest. The books total is shown at the bottom, and the delivery charge is added
+at checkout.
 
 ## Checkout
 
 1. Tap **Checkout** in the cart.
-2. Check your name, mobile number and address. They are filled in from your
-   profile.
-3. Choose your **division** and **district**. Delivery is 70 Tk in Dhaka
-   district and 120 Tk elsewhere.
-4. Add a note for the seller or a promo code if you have one.
-5. Tap **Place order**.
+2. Check the books and their quantities; you can change them or take a book
+   out here too.
+3. Add a promo code if you have one. Checkout tells you about the codes
+   running, such as free delivery once your books come to enough.
+4. Check your name, e-mail address, mobile number and address. They are filled
+   in from your account and profile.
+5. Choose your **division** and **district**. Delivery is 70 Tk in Dhaka
+   district and 120 Tk elsewhere, by courier in a few working days.
+6. Add a note for the seller if you like, and tap **Place order**.
 
 You pay in cash when the books arrive. The confirmation shows your order number,
-which you can copy, and the amount to have ready. If a book sold out while you
-were checking out, the confirmation says so and the rest of the order goes
-ahead.
+which you can copy, the amount to have ready, and a summary of the order. From
+there, **Track your order** opens its tracking page and **Receipt (PDF)** saves
+the receipt. If a book sold out while you were checking out, the confirmation
+says so and the rest of the order goes ahead.
 
 ## Your orders
 
